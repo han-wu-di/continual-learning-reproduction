@@ -1,0 +1,7 @@
+method,seed,final_class_il_accuracy_pct,final_task_il_accuracy_pct
+ER,0,30.33,70.44
+DER++,0,48.01,85.13
+ER,1,47.17,83.39
+DER++,1,46.87,84.17
+ER,2,48.72,84.46
+DER++,2,52.02,85.69
